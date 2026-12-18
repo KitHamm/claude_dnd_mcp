@@ -1,0 +1,1 @@
+ALTER TABLE "npcs" DROP COLUMN "met";
